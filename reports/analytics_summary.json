@@ -1,0 +1,62 @@
+{
+  "source_tables": [
+    "fact_trips",
+    "dim_zone"
+  ],
+  "borough_summary": [
+    {
+      "borough": "Manhattan",
+      "total_trips": 8709627,
+      "avg_total_amount": 24.18,
+      "avg_distance": 4.61
+    },
+    {
+      "borough": "Queens",
+      "total_trips": 409619,
+      "avg_total_amount": 36.26,
+      "avg_distance": 12.66
+    },
+    {
+      "borough": "Brooklyn",
+      "total_trips": 393105,
+      "avg_total_amount": 31.75,
+      "avg_distance": 15.85
+    },
+    {
+      "borough": "Bronx",
+      "total_trips": 95487,
+      "avg_total_amount": 32.8,
+      "avg_distance": 20.49
+    },
+    {
+      "borough": "Unknown",
+      "total_trips": 10174,
+      "avg_total_amount": 23.18,
+      "avg_distance": 2.26
+    },
+    {
+      "borough": "Staten Island",
+      "total_trips": 830,
+      "avg_total_amount": 29.6,
+      "avg_distance": 5.59
+    },
+    {
+      "borough": "Outside of NYC",
+      "total_trips": 792,
+      "avg_total_amount": 33.57,
+      "avg_distance": 8.66
+    },
+    {
+      "borough": "EWR",
+      "total_trips": 89,
+      "avg_total_amount": 37.11,
+      "avg_distance": 0.76
+    }
+  ],
+  "model_metrics": {
+    "model": "RandomForestRegressor",
+    "mae": 3.375,
+    "rmse": 5.426,
+    "r2_score": 0.7522
+  }
+}

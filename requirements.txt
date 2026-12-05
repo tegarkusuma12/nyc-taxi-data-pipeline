@@ -1,0 +1,10 @@
+pandas>=2.1.0
+pyarrow>=14.0.0
+duckdb>=0.10.0
+requests>=2.31.0
+scikit-learn>=1.4.0
+matplotlib>=3.8.0
+python-dotenv>=1.0.0
+pytest>=8.0.0
+ruff>=0.4.0
+apache-airflow>=2.8.0

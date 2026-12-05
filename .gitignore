@@ -1,0 +1,25 @@
+# Virtual environment & cache Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Secret & konfigurasi lokal
+.env
+
+# Abaikan semua file .md di folder root KECUALI README.md
+# (docs/*.md dan reports/*.md tetap aman masuk Git)
+/*.md
+!/README.md
+
+# Data berukuran besar (hanya data/sample/ yang boleh masuk Git)
+data/raw/
+data/quarantine/
+data/processed/
+data/metadata/
+*.duckdb
+*.duckdb.wal
+
+# Log lokal
+logs/
+*.log
