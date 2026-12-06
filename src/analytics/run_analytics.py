@@ -115,8 +115,7 @@ def run_analytics(
         )
 
     with duckdb.connect(duckdb_path, read_only=True) as con:
-        df_borough = con.execute(
-            """
+        df_borough = con.execute("""
             SELECT
                 COALESCE(z.borough, 'Outside of NYC') AS borough,
                 COUNT(*) AS total_trips,
@@ -127,11 +126,9 @@ def run_analytics(
             WHERE f.is_outlier = FALSE
             GROUP BY COALESCE(z.borough, 'Outside of NYC')
             ORDER BY total_trips DESC
-            """
-        ).df()
+            """).df()
 
-        df_hourly = con.execute(
-            """
+        df_hourly = con.execute("""
             SELECT
                 pickup_hour,
                 COUNT(*) AS total_trips,
@@ -141,11 +138,9 @@ def run_analytics(
             WHERE is_outlier = FALSE
             GROUP BY pickup_hour
             ORDER BY pickup_hour
-            """
-        ).df()
+            """).df()
 
-        df_model = con.execute(
-            """
+        df_model = con.execute("""
             SELECT
                 trip_distance,
                 trip_duration_min,
@@ -157,8 +152,7 @@ def run_analytics(
             FROM fact_trips
             WHERE is_outlier = FALSE
             USING SAMPLE 50000 ROWS
-            """
-        ).df()
+            """).df()
 
     save_eda_charts(df_borough, df_hourly, output_path=output_chart)
 

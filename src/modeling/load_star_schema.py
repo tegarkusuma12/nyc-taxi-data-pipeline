@@ -22,23 +22,18 @@ def load_star_schema(
         con.register("stg_trips", df)
         con.register("stg_zone", df_zone)
 
-        con.execute(
-            """
+        con.execute("""
             INSERT OR REPLACE INTO dim_zone
             SELECT LocationID, Borough, Zone, service_zone FROM stg_zone
-        """
-        )
+        """)
 
-        con.execute(
-            """
+        con.execute("""
             INSERT OR REPLACE INTO dim_payment VALUES
             (1, 'Credit card'), (2, 'Cash'), (3, 'No charge'),
             (4, 'Dispute'), (5, 'Unknown'), (6, 'Voided trip')
-        """
-        )
+        """)
 
-        con.execute(
-            """
+        con.execute("""
             INSERT OR IGNORE INTO dim_date
             SELECT DISTINCT
                 CAST(strftime(tpep_pickup_datetime, '%Y%m%d') AS INTEGER) AS date_key,
@@ -48,11 +43,9 @@ def load_star_schema(
                 DAY(tpep_pickup_datetime),
                 DAYOFWEEK(tpep_pickup_datetime)
             FROM stg_trips
-        """
-        )
+        """)
 
-        con.execute(
-            """
+        con.execute("""
             INSERT OR REPLACE INTO fact_trips
             SELECT
                 trip_id,
@@ -70,8 +63,7 @@ def load_star_schema(
                 is_outlier,
                 batch_period
             FROM stg_trips
-        """
-        )
+        """)
 
         total = con.execute("SELECT COUNT(*) FROM fact_trips").fetchone()[0]
         logger.info(
