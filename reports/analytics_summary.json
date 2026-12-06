@@ -3,6 +3,7 @@
     "fact_trips",
     "dim_zone"
   ],
+  "eda_chart": "reports/eda_nyc_taxi.png",
   "borough_summary": [
     {
       "borough": "Manhattan",
@@ -53,10 +54,156 @@
       "avg_distance": 0.76
     }
   ],
+  "hourly_summary": [
+    {
+      "pickup_hour": 0,
+      "total_trips": 298855,
+      "avg_total_amount": 26.85,
+      "avg_distance": 4.79
+    },
+    {
+      "pickup_hour": 1,
+      "total_trips": 205679,
+      "avg_total_amount": 26.55,
+      "avg_distance": 5.78
+    },
+    {
+      "pickup_hour": 2,
+      "total_trips": 138157,
+      "avg_total_amount": 26.04,
+      "avg_distance": 7.95
+    },
+    {
+      "pickup_hour": 3,
+      "total_trips": 102892,
+      "avg_total_amount": 26.61,
+      "avg_distance": 8.42
+    },
+    {
+      "pickup_hour": 4,
+      "total_trips": 79307,
+      "avg_total_amount": 28.73,
+      "avg_distance": 9.67
+    },
+    {
+      "pickup_hour": 5,
+      "total_trips": 84963,
+      "avg_total_amount": 28.36,
+      "avg_distance": 9.32
+    },
+    {
+      "pickup_hour": 6,
+      "total_trips": 167611,
+      "avg_total_amount": 26.62,
+      "avg_distance": 10.83
+    },
+    {
+      "pickup_hour": 7,
+      "total_trips": 301940,
+      "avg_total_amount": 25.42,
+      "avg_distance": 11.38
+    },
+    {
+      "pickup_hour": 8,
+      "total_trips": 402512,
+      "avg_total_amount": 25.22,
+      "avg_distance": 10.77
+    },
+    {
+      "pickup_hour": 9,
+      "total_trips": 419719,
+      "avg_total_amount": 24.16,
+      "avg_distance": 6.37
+    },
+    {
+      "pickup_hour": 10,
+      "total_trips": 421210,
+      "avg_total_amount": 23.77,
+      "avg_distance": 6.47
+    },
+    {
+      "pickup_hour": 11,
+      "total_trips": 449646,
+      "avg_total_amount": 23.95,
+      "avg_distance": 5.26
+    },
+    {
+      "pickup_hour": 12,
+      "total_trips": 481752,
+      "avg_total_amount": 23.88,
+      "avg_distance": 4.63
+    },
+    {
+      "pickup_hour": 13,
+      "total_trips": 496847,
+      "avg_total_amount": 23.88,
+      "avg_distance": 4.15
+    },
+    {
+      "pickup_hour": 14,
+      "total_trips": 521708,
+      "avg_total_amount": 23.88,
+      "avg_distance": 4.67
+    },
+    {
+      "pickup_hour": 15,
+      "total_trips": 550233,
+      "avg_total_amount": 23.94,
+      "avg_distance": 3.36
+    },
+    {
+      "pickup_hour": 16,
+      "total_trips": 531397,
+      "avg_total_amount": 24.92,
+      "avg_distance": 3.82
+    },
+    {
+      "pickup_hour": 17,
+      "total_trips": 605358,
+      "avg_total_amount": 25.19,
+      "avg_distance": 4.44
+    },
+    {
+      "pickup_hour": 18,
+      "total_trips": 646410,
+      "avg_total_amount": 25.1,
+      "avg_distance": 3.91
+    },
+    {
+      "pickup_hour": 19,
+      "total_trips": 590441,
+      "avg_total_amount": 25.2,
+      "avg_distance": 4.45
+    },
+    {
+      "pickup_hour": 20,
+      "total_trips": 588659,
+      "avg_total_amount": 25.24,
+      "avg_distance": 5.87
+    },
+    {
+      "pickup_hour": 21,
+      "total_trips": 594831,
+      "avg_total_amount": 25.84,
+      "avg_distance": 5.6
+    },
+    {
+      "pickup_hour": 22,
+      "total_trips": 534666,
+      "avg_total_amount": 26.23,
+      "avg_distance": 5.32
+    },
+    {
+      "pickup_hour": 23,
+      "total_trips": 404930,
+      "avg_total_amount": 26.6,
+      "avg_distance": 4.85
+    }
+  ],
   "model_metrics": {
     "model": "RandomForestRegressor",
-    "mae": 3.375,
-    "rmse": 5.426,
-    "r2_score": 0.7522
+    "mae": 3.269,
+    "rmse": 5.187,
+    "r2_score": 0.7692
   }
 }
