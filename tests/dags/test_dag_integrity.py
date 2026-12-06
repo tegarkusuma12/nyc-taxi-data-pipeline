@@ -14,7 +14,7 @@ def test_dag_file_exists_and_valid_python_syntax():
 def test_dag_contains_required_tasks_and_alerting():
     source = DAG_FILE.read_text(encoding="utf-8")
     required_tokens = [
-        "nyc_taxi_end_to_end_pipeline",
+        "nyc_taxi_pipeline",
         "on_failure_callback",
         "notify_failure",
         "ingest_nyc_taxi",
